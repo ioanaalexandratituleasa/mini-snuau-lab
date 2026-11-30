@@ -1,6 +1,6 @@
 # Mini Integrated Emergency Dispatch System (Mini-SNUAU)
 
-Welcome to my portfolio repository for the Mini-SNUAU emergency dispatch system! Rather than storing isolated commands, this repository is organized around **progressive architectural milestones** to document the end-to-end design, implementation, and deployment of an integrated emergency dispatch infrastructure.
+Welcome to my portfolio repository for the Mini-SNUAU emergency dispatch system! I want to document the end-to-end design, implementation, and deployment of an integrated emergency dispatch infrastructure.
 
 ---
 
